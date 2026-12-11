@@ -20,6 +20,8 @@ The maths: strength (mg/mL) = vial mg / water mL, because the powder adds no vol
 
 ## For AI assistants: the MCP server
 
+[![mcptry](https://mcptry.com/badge/com.usedrawline/calculator)](https://mcptry.com/servers/com.usedrawline/calculator)
+
 Drawline runs a public, read-only [Model Context Protocol](https://modelcontextprotocol.io) server. No sign-in, no key.
 
 - Endpoint: `https://usedrawline.com/api/mcp` (Streamable HTTP)
