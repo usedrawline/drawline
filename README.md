@@ -18,6 +18,38 @@ This repository publishes the data behind two of Drawline's pages, so anyone can
 
 The maths: strength (mg/mL) = vial mg / water mL, because the powder adds no volume; units on a U-100 syringe = (dose mg / strength) x 100. A strength printed on the label after mixing wins. Drawline never suggests a dose, a schedule or a compound.
 
+## For AI assistants: the MCP server
+
+Drawline runs a public, read-only [Model Context Protocol](https://modelcontextprotocol.io) server. No sign-in, no key.
+
+- Endpoint: `https://usedrawline.com/api/mcp` (Streamable HTTP)
+- Official MCP Registry: `com.usedrawline/calculator`
+- Server card: [`https://usedrawline.com/.well-known/mcp/server-card.json`](https://usedrawline.com/.well-known/mcp/server-card.json)
+- Plain-text guides for models: [`llms.txt`](https://usedrawline.com/llms.txt) and [`llms-full.txt`](https://usedrawline.com/llms-full.txt)
+
+Client configuration:
+
+```json
+{
+  "mcpServers": {
+    "drawline": {
+      "type": "streamable-http",
+      "url": "https://usedrawline.com/api/mcp"
+    }
+  }
+}
+```
+
+| Tool | What it does |
+|---|---|
+| `calculate_syringe_units` | Arithmetic only: the volume and syringe units for a dose the user already has, from a powder vial (amount and water added) or a liquid vial (label strength). Never suggests a dose. |
+| `solve_bac_water_for_target_line` | Arithmetic only: how much bacteriostatic water puts a given amount on a chosen syringe line (U-100 or U-40). Never suggests a dose. |
+| `convert_same_dose_new_vial` | Arithmetic only: the U-100 units that hold the same amount when a new vial has a different strength (mg per mL), from the units drawn on the old vial. Never suggests a dose. |
+| `get_compound_regulatory_status` | FDA status, the strength of human evidence and the profile link for a compound (for example semaglutide, tirzepatide, BPC-157). No dosing. |
+| `get_storage_rules` | Fridge, room-temperature, in-use and discard rules from the FDA label of a prescribed pen or vial (for example Wegovy, Zepbound, Ozempic). |
+
+Every tool is arithmetic on numbers the user supplies, or a published fact with its source. None suggests a dose, a schedule or a compound.
+
 ## Syringe accuracy, in short
 
 Less accurate than most people think once the draw gets very small. In lab studies, people measuring 1 unit on a U-100 insulin syringe were off by about 20% or more on average, while 10 units came out close to exact. Most of the error comes from people, not the syringe: reading the line, air bubbles and plunger movement.
