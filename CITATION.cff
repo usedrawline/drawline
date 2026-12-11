@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Drawline calculator validation and insulin syringe accuracy data"
+authors:
+  - name: "Drawline (Nautilus Tech Labs LLC)"
+url: "https://usedrawline.com/about/calculator-validation/"
+license: CC-BY-4.0
+date-released: "2026-12-11"

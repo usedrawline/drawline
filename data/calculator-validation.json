@@ -1,0 +1,1140 @@
+{
+ "source": "https://usedrawline.com/about/calculator-validation/",
+ "generated": "2026-12-11",
+ "cases": [
+  {
+   "id": "pc-mix-1",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "",
+   "inputs": "10 mg vial, 2 mL water, dose 250 mcg, U-100 1 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "10",
+    "water": "2",
+    "dose": "250",
+    "doseUnit": "mcg",
+    "syr": "u100-100"
+   },
+   "result": "5 units",
+   "detail": "Volume 0.05 mL. Between lines."
+  },
+  {
+   "id": "pc-mix-2",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "",
+   "inputs": "5 mg vial, 2 mL water, dose 250 mcg, U-100 0.3 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "2",
+    "dose": "250",
+    "doseUnit": "mcg",
+    "syr": "u100-30"
+   },
+   "result": "10 units",
+   "detail": "Volume 0.1 mL. Clean draw."
+  },
+  {
+   "id": "pc-mix-3",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "",
+   "inputs": "10 mg vial, 3 mL water, dose 2 mg, U-100 1 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "10",
+    "water": "3",
+    "dose": "2",
+    "doseUnit": "mg",
+    "syr": "u100-100"
+   },
+   "result": "60 units",
+   "detail": "Volume 0.6 mL. Clean draw."
+  },
+  {
+   "id": "pc-mix-4",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "",
+   "inputs": "5 mg vial, 2.5 mL water, dose 333 mcg, U-100 0.5 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "2.5",
+    "dose": "333",
+    "doseUnit": "mcg",
+    "syr": "u100-50"
+   },
+   "result": "16.7 units",
+   "detail": "Volume 0.167 mL. Between lines."
+  },
+  {
+   "id": "pc-mix-u100",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "",
+   "inputs": "5 mg vial, 1 mL water, dose 500 mcg, U-100 1 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "1",
+    "dose": "500",
+    "doseUnit": "mcg",
+    "syr": "u100-100"
+   },
+   "result": "10 units",
+   "detail": "Volume 0.1 mL. Clean draw."
+  },
+  {
+   "id": "pc-target-1",
+   "calc": "Peptide calculator: not mixed yet",
+   "stop": "",
+   "inputs": "10 mg vial, not mixed, dose 250 mcg, land it on 5 units, U-100 1 mL syringe",
+   "input": {
+    "mode": "target",
+    "vial": "10",
+    "dose": "250",
+    "doseUnit": "mcg",
+    "target": "5",
+    "syr": "u100-100"
+   },
+   "result": "2 mL",
+   "detail": "Then draw to 5 units. Between lines."
+  },
+  {
+   "id": "pc-target-2",
+   "calc": "Peptide calculator: not mixed yet",
+   "stop": "",
+   "inputs": "5 mg vial, not mixed, dose 250 mcg, land it on 10 units, U-100 0.3 mL syringe",
+   "input": {
+    "mode": "target",
+    "vial": "5",
+    "dose": "250",
+    "doseUnit": "mcg",
+    "target": "10",
+    "syr": "u100-30"
+   },
+   "result": "2 mL",
+   "detail": "Then draw to 10 units. Clean draw."
+  },
+  {
+   "id": "pc-premix-1",
+   "calc": "Peptide calculator: came as a liquid",
+   "stop": "",
+   "inputs": "2.5 mg/mL on the label, dose 1 mg, U-100 1 mL syringe",
+   "input": {
+    "mode": "premix",
+    "conc": "2.5",
+    "pdose": "1",
+    "pdoseUnit": "mg",
+    "syr": "u100-100"
+   },
+   "result": "40 units",
+   "detail": "Volume 0.4 mL. Clean draw."
+  },
+  {
+   "id": "pc-premix-tb",
+   "calc": "Peptide calculator: came as a liquid",
+   "stop": "",
+   "inputs": "200 mg/mL on the label, dose 100 mg, 1 mL marked in mL syringe",
+   "input": {
+    "mode": "premix",
+    "conc": "200",
+    "pdose": "100",
+    "pdoseUnit": "mg",
+    "syr": "tb"
+   },
+   "result": "0.50 mL",
+   "detail": "Volume 0.5 mL. Clean draw."
+  },
+  {
+   "id": "pc-stop-vial",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "vial",
+   "inputs": "5 mg vial, 0.5 mL water, dose 6 mg, U-100 1 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "0.5",
+    "dose": "6",
+    "doseUnit": "mg",
+    "syr": "u100-100"
+   },
+   "result": "Do not draw",
+   "detail": "The dose is bigger than the whole vial."
+  },
+  {
+   "id": "pc-stop-ml",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "ml",
+   "inputs": "10 mg vial, 2 mL water, dose 10 mg, U-100 1 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "10",
+    "water": "2",
+    "dose": "10",
+    "doseUnit": "mg",
+    "syr": "u100-100"
+   },
+   "result": "Do not draw",
+   "detail": "That works out to 2 mL, more than a 1 mL syringe holds."
+  },
+  {
+   "id": "pc-stop-cap",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "cap",
+   "inputs": "5 mg vial, 2 mL water, dose 1 mg, U-100 0.3 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "2",
+    "dose": "1",
+    "doseUnit": "mg",
+    "syr": "u100-30"
+   },
+   "result": "Do not draw",
+   "detail": "That is 40 units (0.4 mL), more than this syringe holds (30 units)."
+  },
+  {
+   "id": "pc-stop-tiny",
+   "calc": "Peptide calculator: already mixed",
+   "stop": "tiny",
+   "inputs": "5 mg vial, 2 mL water, dose 1 mcg, U-100 1 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "2",
+    "dose": "1",
+    "doseUnit": "mcg",
+    "syr": "u100-100"
+   },
+   "result": "Do not draw",
+   "detail": "Under 2 units is too small to measure safely."
+  },
+  {
+   "id": "pc-stop-mcg",
+   "calc": "Peptide calculator: came as a liquid",
+   "stop": "tiny",
+   "inputs": "15 mg/mL on the label, dose 7.5 mcg, U-100 1 mL syringe",
+   "input": {
+    "mode": "premix",
+    "conc": "15",
+    "pdose": "7.5",
+    "pdoseUnit": "mcg",
+    "syr": "u100-100"
+   },
+   "result": "Do not draw",
+   "detail": "Under 2 units is too small to measure safely."
+  },
+  {
+   "id": "pc-stop-premix-ml",
+   "calc": "Peptide calculator: came as a liquid",
+   "stop": "ml",
+   "inputs": "2.5 mg/mL on the label, dose 25 mg, U-100 1 mL syringe",
+   "input": {
+    "mode": "premix",
+    "conc": "2.5",
+    "pdose": "25",
+    "pdoseUnit": "mg",
+    "syr": "u100-100"
+   },
+   "result": "Do not draw",
+   "detail": "That works out to 10 mL, more than a 1 mL syringe holds."
+  },
+  {
+   "id": "spray-label-1",
+   "calc": "Peptide calculator: nasal spray",
+   "stop": "",
+   "inputs": "100 mcg a spray on the label, dose 200 mcg",
+   "input": {
+    "spBy": "label",
+    "spPer": "100",
+    "spPerUnit": "mcg",
+    "sdose": "200",
+    "sdoseUnit": "mcg"
+   },
+   "result": "2 sprays",
+   "detail": "Each spray 100 mcg. Whole sprays."
+  },
+  {
+   "id": "spray-bottle-1",
+   "calc": "Peptide calculator: nasal spray",
+   "stop": "",
+   "inputs": "10 mg in the bottle, 5 mL of liquid, 0.1 mL a spray, dose 600 mcg",
+   "input": {
+    "spBy": "bottle",
+    "spAmt": "10",
+    "spAmtUnit": "mg",
+    "spVol": "5",
+    "spPump": "0.1",
+    "sdose": "600",
+    "sdoseUnit": "mcg"
+   },
+   "result": "3 sprays",
+   "detail": "Each spray 200 mcg. Whole sprays."
+  },
+  {
+   "id": "spray-between",
+   "calc": "Peptide calculator: nasal spray",
+   "stop": "",
+   "inputs": "10 mg in the bottle, 5 mL of liquid, 0.1 mL a spray, dose 500 mcg",
+   "input": {
+    "spBy": "bottle",
+    "spAmt": "10",
+    "spAmtUnit": "mg",
+    "spVol": "5",
+    "spPump": "0.1",
+    "sdose": "500",
+    "sdoseUnit": "mcg"
+   },
+   "result": "2.5 sprays",
+   "detail": "Each spray 200 mcg. Between sprays."
+  },
+  {
+   "id": "spray-stop-one",
+   "calc": "Peptide calculator: nasal spray",
+   "stop": "spray1",
+   "inputs": "100 mcg a spray on the label, dose 50 mcg",
+   "input": {
+    "spBy": "label",
+    "spPer": "100",
+    "spPerUnit": "mcg",
+    "sdose": "50",
+    "sdoseUnit": "mcg"
+   },
+   "result": "Do not use",
+   "detail": "Your dose is less than one spray (100 mcg a spray)."
+  },
+  {
+   "id": "spray-stop-bottle",
+   "calc": "Peptide calculator: nasal spray",
+   "stop": "bottle",
+   "inputs": "1 mg in the bottle, 5 mL of liquid, 0.1 mL a spray, dose 2 mg",
+   "input": {
+    "spBy": "bottle",
+    "spAmt": "1",
+    "spAmtUnit": "mg",
+    "spVol": "5",
+    "spPump": "0.1",
+    "sdose": "2",
+    "sdoseUnit": "mg"
+   },
+   "result": "Do not use",
+   "detail": "The dose is bigger than the whole bottle."
+  },
+  {
+   "id": "spray-stop-pump",
+   "calc": "Peptide calculator: nasal spray",
+   "stop": "pump",
+   "inputs": "10 mg in the bottle, 5 mL of liquid, 1 mL a spray, dose 500 mcg",
+   "input": {
+    "spBy": "bottle",
+    "spAmt": "10",
+    "spAmtUnit": "mg",
+    "spVol": "5",
+    "spPump": "1",
+    "sdose": "500",
+    "sdoseUnit": "mcg"
+   },
+   "result": "Do not use",
+   "detail": "1 mL is more than one spray holds."
+  },
+  {
+   "id": "chart-mix-50",
+   "calc": "Peptide calculator: marking chart",
+   "stop": "",
+   "inputs": "5 mg vial, 2 mL water, dose 330 mcg, U-100 0.5 mL syringe",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "2",
+    "dose": "330",
+    "doseUnit": "mcg",
+    "syr": "u100-50"
+   },
+   "result": "13.2 units is 330 mcg",
+   "detail": "10 units: 250 mcg; 20 units: 500 mcg; 30 units: 750 mcg; 40 units: 1 mg; 50 units: 1.25 mg"
+  },
+  {
+   "id": "drag-mix-20",
+   "calc": "Peptide calculator: drag the plunger",
+   "stop": "",
+   "inputs": "10 mg vial, 2 mL water, dose in mcg, U-100 1 mL syringe, plunger moved to the 20-unit mark with the arrow keys",
+   "input": {
+    "mode": "mix",
+    "vial": "10",
+    "water": "2",
+    "doseUnit": "mcg",
+    "syr": "u100-100",
+    "mark": 20
+   },
+   "result": "20 units",
+   "detail": "Dose field 1000 mcg. Clean draw."
+  },
+  {
+   "id": "drag-mix-30",
+   "calc": "Peptide calculator: drag the plunger",
+   "stop": "",
+   "inputs": "5 mg vial, 2.5 mL water, dose in mg, U-100 0.3 mL syringe, plunger moved to the 25-unit mark with the arrow keys",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "2.5",
+    "doseUnit": "mg",
+    "syr": "u100-30",
+    "mark": 25
+   },
+   "result": "25 units",
+   "detail": "Dose field 0.5 mg. Clean draw."
+  },
+  {
+   "id": "drag-premix-tb",
+   "calc": "Peptide calculator: drag the plunger",
+   "stop": "",
+   "inputs": "200 mg/mL on the label, dose in mg, 1 mL marked in mL syringe, plunger moved to the 0.50 mL mark with the arrow keys",
+   "input": {
+    "mode": "premix",
+    "conc": "200",
+    "pdoseUnit": "mg",
+    "syr": "tb",
+    "mark": 50
+   },
+   "result": "0.50 mL",
+   "detail": "Dose field 100 mg. Clean draw."
+  },
+  {
+   "id": "drag-target-10",
+   "calc": "Peptide calculator: water from a wanted line",
+   "stop": "",
+   "inputs": "10 mg vial, not mixed, dose 500 mcg, U-100 1 mL syringe, plunger moved to the 10-unit mark with the arrow keys",
+   "input": {
+    "mode": "target",
+    "vial": "10",
+    "dose": "500",
+    "doseUnit": "mcg",
+    "target": "5",
+    "syr": "u100-100",
+    "mark": 10
+   },
+   "result": "2 mL",
+   "detail": "Line 10, BAC water 2 mL. Clean draw."
+  },
+  {
+   "id": "pc-stop-cap-premix",
+   "calc": "Peptide calculator: came as a liquid",
+   "stop": "cap",
+   "inputs": "2.5 mg/mL on the label, dose 1 mg, U-100 0.3 mL syringe",
+   "input": {
+    "mode": "premix",
+    "conc": "2.5",
+    "pdose": "1",
+    "pdoseUnit": "mg",
+    "syr": "u100-30"
+   },
+   "result": "Do not draw",
+   "detail": "That is 40 units (0.4 mL), more than this syringe holds (30 units)."
+  },
+  {
+   "id": "plan-1",
+   "calc": "Plan your supply",
+   "stop": "",
+   "inputs": "10 mg vial, 2 mL water, dose 250 mcg, U-100 1 mL syringe, 7 a week for 12 weeks",
+   "input": {
+    "mode": "mix",
+    "vial": "10",
+    "water": "2",
+    "dose": "250",
+    "doseUnit": "mcg",
+    "syr": "u100-100",
+    "freq": "7",
+    "weeks": "12"
+   },
+   "result": "One vial lasts about 28 days (its day-28 discard date). You need 3 vials for 12 weeks.",
+   "detail": "Uses your dose from step 1: 250 mcg per injection, 40 doses in each vial, 28 of them used before day 28."
+  },
+  {
+   "id": "plan-2",
+   "calc": "Plan your supply",
+   "stop": "",
+   "inputs": "5 mg vial, 2 mL water, dose 500 mcg, U-100 1 mL syringe, 1 a week for 12 weeks",
+   "input": {
+    "mode": "mix",
+    "vial": "5",
+    "water": "2",
+    "dose": "500",
+    "doseUnit": "mcg",
+    "syr": "u100-100",
+    "freq": "1",
+    "weeks": "12"
+   },
+   "result": "One vial lasts about 28 days (its day-28 discard date). You need 3 vials for 12 weeks.",
+   "detail": "Uses your dose from step 1: 500 mcg per injection, 10 doses in each vial, 4 of them used before day 28."
+  },
+  {
+   "id": "ladder-1",
+   "calc": "Step-up schedule",
+   "stop": "",
+   "inputs": "10 mg vial, 2 mL water, dose 250 mcg, U-100 1 mL syringe, up 250 mcg a step, 3 steps of 2 weeks",
+   "input": {
+    "mode": "mix",
+    "vial": "10",
+    "water": "2",
+    "dose": "250",
+    "doseUnit": "mcg",
+    "syr": "u100-100",
+    "linc": "250",
+    "lcount": "3",
+    "lweeks": "2"
+   },
+   "result": "5 units, 10 units, 15 units",
+   "detail": "step 1, weeks 1–2: 250 mcg; step 2, weeks 3–4: 500 mcg; step 3, weeks 5–6: 750 mcg"
+  },
+  {
+   "id": "ladder-stop",
+   "calc": "Step-up schedule",
+   "stop": "cap",
+   "inputs": "10 mg vial, 2 mL water, dose 1.5 mg, U-100 0.5 mL syringe, up 0.5 mg a step, 4 steps of 4 weeks",
+   "input": {
+    "mode": "mix",
+    "vial": "10",
+    "water": "2",
+    "dose": "1.5",
+    "doseUnit": "mg",
+    "syr": "u100-50",
+    "linc": "0.5",
+    "lcount": "4",
+    "lweeks": "4"
+   },
+   "result": "30 units, 40 units, 50 units, Do not draw",
+   "detail": "step 1, weeks 1–4: 1.5 mg; step 2, weeks 5–8: 2 mg; step 3, weeks 9–12: 2.5 mg; step 4, weeks 13–16: 3 mg"
+  },
+  {
+   "id": "cc-bpc",
+   "calc": "Compound calculator: BPC-157",
+   "stop": "",
+   "inputs": "5 mg vial, 2 mL water, dose 250 mcg, U-100 1 mL syringe",
+   "input": {
+    "mcVial": "5",
+    "mcWater": "2",
+    "mcDose": "250",
+    "mcU": "mcg",
+    "mcS": "u100"
+   },
+   "result": "10 units",
+   "detail": "Lands on a marked line. Volume: 0.1 mL."
+  },
+  {
+   "id": "cc-sema",
+   "calc": "Compound calculator: semaglutide",
+   "stop": "",
+   "inputs": "2.5 mg/mL on the label, dose 0.25 mg, U-100 0.5 mL syringe",
+   "input": {
+    "mcConc": "2.5",
+    "mcDose": "0.25",
+    "mcU": "mg",
+    "mcS": "u50"
+   },
+   "result": "10 units",
+   "detail": "Lands on a marked line. Volume: 0.1 mL."
+  },
+  {
+   "id": "cc-sema-max",
+   "calc": "Compound calculator: semaglutide",
+   "stop": "",
+   "inputs": "10 mg/mL on the label, dose 7.2 mg, U-100 1 mL syringe",
+   "input": {
+    "mcConc": "10",
+    "mcDose": "7.2",
+    "mcU": "mg",
+    "mcS": "u100"
+   },
+   "result": "72 units",
+   "detail": "Lands on a marked line. Volume: 0.72 mL."
+  },
+  {
+   "id": "cc-tirz",
+   "calc": "Compound calculator: tirzepatide",
+   "stop": "",
+   "inputs": "10 mg/mL on the label, dose 5 mg, U-100 1 mL syringe",
+   "input": {
+    "mcConc": "10",
+    "mcDose": "5",
+    "mcU": "mg",
+    "mcS": "u100"
+   },
+   "result": "50 units",
+   "detail": "Lands on a marked line. Volume: 0.5 mL."
+  },
+  {
+   "id": "cc-trt",
+   "calc": "Compound calculator: testosterone",
+   "stop": "",
+   "inputs": "200 mg/mL on the label, dose 100 mg, 1 mL marked in mL syringe",
+   "input": {
+    "mcConc": "200",
+    "mcDose": "100",
+    "mcU": "mg",
+    "mcS": "tb"
+   },
+   "result": "0.50 mL",
+   "detail": "Draw to the 0.50 mL line."
+  },
+  {
+   "id": "cc-stop-sema",
+   "calc": "Compound calculator: semaglutide",
+   "stop": "max-semaglutide",
+   "inputs": "10 mg/mL on the label, dose 8 mg, U-100 1 mL syringe",
+   "input": {
+    "mcConc": "10",
+    "mcDose": "8",
+    "mcU": "mg",
+    "mcS": "u100"
+   },
+   "result": "Do not draw",
+   "detail": "8 mg is more than the highest dose on the Wegovy HD label (7.2 mg)."
+  },
+  {
+   "id": "cc-stop-tirz",
+   "calc": "Compound calculator: tirzepatide",
+   "stop": "max-tirzepatide",
+   "inputs": "20 mg/mL on the label, dose 16 mg, U-100 1 mL syringe",
+   "input": {
+    "mcConc": "20",
+    "mcDose": "16",
+    "mcU": "mg",
+    "mcS": "u100"
+   },
+   "result": "Do not draw",
+   "detail": "16 mg is more than the highest dose on the Zepbound and Mounjaro label (15 mg)."
+  },
+  {
+   "id": "cc-stop-vial",
+   "calc": "Compound calculator: BPC-157",
+   "stop": "vial",
+   "inputs": "5 mg vial, 0.5 mL water, dose 6 mg, U-100 1 mL syringe",
+   "input": {
+    "mcVial": "5",
+    "mcWater": "0.5",
+    "mcDose": "6",
+    "mcU": "mg",
+    "mcS": "u100"
+   },
+   "result": "Do not draw",
+   "detail": "6 mg is more than the whole vial holds (5 mg)."
+  },
+  {
+   "id": "cc-stop-ml",
+   "calc": "Compound calculator: testosterone",
+   "stop": "ml",
+   "inputs": "200 mg/mL on the label, dose 250 mg, 1 mL marked in mL syringe",
+   "input": {
+    "mcConc": "200",
+    "mcDose": "250",
+    "mcU": "mg",
+    "mcS": "tb"
+   },
+   "result": "Do not draw",
+   "detail": "That works out to 1.25 mL, more than a 1 mL syringe holds."
+  },
+  {
+   "id": "cc-stop-cap",
+   "calc": "Compound calculator: semaglutide",
+   "stop": "cap",
+   "inputs": "2.5 mg/mL on the label, dose 1 mg, U-100 0.3 mL syringe",
+   "input": {
+    "mcConc": "2.5",
+    "mcDose": "1",
+    "mcU": "mg",
+    "mcS": "u30"
+   },
+   "result": "Do not draw",
+   "detail": "This dose will not fit this syringe."
+  },
+  {
+   "id": "cc-stop-tiny",
+   "calc": "Compound calculator: tirzepatide",
+   "stop": "tiny",
+   "inputs": "15 mg/mL on the label, dose 7.5 mcg, U-100 1 mL syringe",
+   "input": {
+    "mcConc": "15",
+    "mcDose": "7.5",
+    "mcU": "mcg",
+    "mcS": "u100"
+   },
+   "result": "Do not draw",
+   "detail": "Under 2 units (0.001 mL) is too small to measure safely."
+  },
+  {
+   "id": "blend-1",
+   "calc": "Blend calculator",
+   "stop": "",
+   "inputs": "10 mg vial, 10 mg TB-500, 2 mL water, dose 500 mcg, U-100 1 mL syringe",
+   "input": {
+    "mcVial": "10",
+    "mcN2": "TB-500",
+    "mcVial2": "10",
+    "mcWater": "2",
+    "mcDose": "500",
+    "mcU": "mcg",
+    "mcS": "u100"
+   },
+   "result": "10 units",
+   "detail": "Each draw also carries TB-500: 500 mcg (5 mg/mL). Lands on a marked line. Volume: 0.1 mL."
+  },
+  {
+   "id": "m2u-1",
+   "calc": "mg to units",
+   "stop": "",
+   "inputs": "5 mg/mL on the label, dose 1 mg, U-100 1 mL syringe",
+   "input": {
+    "mcConc": "5",
+    "mcDose": "1",
+    "mcU": "mg",
+    "mcS": "u100"
+   },
+   "result": "20 units",
+   "detail": "Lands on a marked line. Volume: 0.2 mL."
+  },
+  {
+   "id": "m2u-2",
+   "calc": "mg to units",
+   "stop": "",
+   "inputs": "2 mg/mL on the label, dose 100 mcg, U-100 0.5 mL syringe",
+   "input": {
+    "mcConc": "2",
+    "mcDose": "100",
+    "mcU": "mcg",
+    "mcS": "u50"
+   },
+   "result": "5 units",
+   "detail": "Lands on a marked line. Volume: 0.05 mL."
+  },
+  {
+   "id": "u2m-u100",
+   "calc": "Units to mg",
+   "stop": "",
+   "inputs": "5 mg/mL, a reading of 20 units on a U-100 syringe",
+   "input": {
+    "rvC": "5",
+    "rvU": "20",
+    "rvS": "100"
+   },
+   "result": "20 units = 0.2 mL = 1 mg",
+   "detail": ""
+  },
+  {
+   "id": "u2m-u40",
+   "calc": "Units to mg",
+   "stop": "",
+   "inputs": "5 mg/mL, a reading of 20 units on a U-40 syringe",
+   "input": {
+    "rvC": "5",
+    "rvU": "20",
+    "rvS": "40"
+   },
+   "result": "20 units = 0.5 mL = 2.5 mg",
+   "detail": ""
+  },
+  {
+   "id": "sema-u2m",
+   "calc": "Semaglutide units to mg",
+   "stop": "",
+   "inputs": "2.5 mg/mL on the label, a marking of 20 units on a U-100 1 mL syringe",
+   "input": {
+    "mcConc": "2.5",
+    "mcMark": "20",
+    "mcS": "u100"
+   },
+   "result": "0.5 mg",
+   "detail": "20 units on a U-100 1 mL syringe is 0.2 mL. At 2.5 mg per mL that holds 0.5 mg."
+  },
+  {
+   "id": "tirz-u2m",
+   "calc": "Tirzepatide units to mg",
+   "stop": "",
+   "inputs": "10 mg/mL on the label, a marking of 25 units on a U-100 0.5 mL syringe",
+   "input": {
+    "mcConc": "10",
+    "mcMark": "25",
+    "mcS": "u50"
+   },
+   "result": "2.5 mg",
+   "detail": "25 units on a U-100 0.5 mL syringe is 0.25 mL. At 10 mg per mL that holds 2.5 mg."
+  },
+  {
+   "id": "sema-u2m-stop",
+   "calc": "Semaglutide units to mg",
+   "stop": "cap",
+   "inputs": "2.5 mg/mL on the label, a marking of 60 units on a U-100 0.5 mL syringe",
+   "input": {
+    "mcConc": "2.5",
+    "mcMark": "60",
+    "mcS": "u50"
+   },
+   "result": "Do not draw",
+   "detail": "A U-100 0.5 mL syringe has no 60 units mark."
+  },
+  {
+   "id": "sema-u2m-fwd",
+   "calc": "Semaglutide units to mg, switched to mg to units",
+   "stop": "",
+   "inputs": "2.5 mg/mL on the label, dose 0.5 mg, U-100 1 mL syringe, mg to units picked",
+   "input": {
+    "mcConc": "2.5",
+    "mcDose": "0.5",
+    "mcU": "mg",
+    "mcS": "u100"
+   },
+   "result": "20 units",
+   "detail": "Lands on a marked line. Volume: 0.2 mL."
+  },
+  {
+   "id": "bac-1",
+   "calc": "BAC water",
+   "stop": "",
+   "inputs": "10 mg vial, dose 250 mcg, land it on 10 units, U-100 syringe",
+   "input": {
+    "bwVial": "10",
+    "bwDose": "250",
+    "bwU": "mcg",
+    "bwLine": "10",
+    "bwS": "100"
+   },
+   "result": "4 mL",
+   "detail": "2.5 mg per mL, 40 full doses. Check that 4 mL fits in your vial before adding it."
+  },
+  {
+   "id": "bac-2",
+   "calc": "BAC water",
+   "stop": "",
+   "inputs": "10 mg vial, dose 250 mcg, land it on 5 units, U-100 syringe",
+   "input": {
+    "bwVial": "10",
+    "bwDose": "250",
+    "bwU": "mcg",
+    "bwLine": "5",
+    "bwS": "100"
+   },
+   "result": "2 mL",
+   "detail": "5 mg per mL, 40 full doses. Each dose fills the syringe to the 5 unit line."
+  },
+  {
+   "id": "bac-u40",
+   "calc": "BAC water",
+   "stop": "",
+   "inputs": "10 mg vial, dose 250 mcg, land it on 4 units, U-40 syringe",
+   "input": {
+    "bwVial": "10",
+    "bwDose": "250",
+    "bwU": "mcg",
+    "bwLine": "4",
+    "bwS": "40"
+   },
+   "result": "4 mL",
+   "detail": "2.5 mg per mL, 40 full doses. Check that 4 mL fits in your vial before adding it."
+  },
+  {
+   "id": "bac-round",
+   "calc": "BAC water",
+   "stop": "",
+   "inputs": "5 mg vial, dose 300 mcg, land it on 10 units, U-100 syringe",
+   "input": {
+    "bwVial": "5",
+    "bwDose": "300",
+    "bwU": "mcg",
+    "bwLine": "10",
+    "bwS": "100"
+   },
+   "result": "1.67 mL",
+   "detail": "3 mg per mL, 16 full doses. Most people measure water to 0.1 mL. With 1.7 mL instead, the same dose sits at 10.2 units."
+  },
+  {
+   "id": "bac-stop-vial",
+   "calc": "BAC water",
+   "stop": "vial",
+   "inputs": "5 mg vial, dose 6 mg, land it on 10 units, U-100 syringe",
+   "input": {
+    "bwVial": "5",
+    "bwDose": "6",
+    "bwU": "mg",
+    "bwLine": "10",
+    "bwS": "100"
+   },
+   "result": "No number shown",
+   "detail": "The dose is larger than the whole vial. Check the units (mg or mcg)."
+  },
+  {
+   "id": "nv-1",
+   "calc": "Same dose, new vial",
+   "stop": "",
+   "inputs": "old vial 2.5 mg/mL, 20 units, new vial 5 mg/mL",
+   "input": {
+    "nvOld": "2.5",
+    "nvU": "20",
+    "nvNew": "5"
+   },
+   "result": "10 units",
+   "detail": "20 units of the 2.5 mg/mL vial holds 0.5 mg. At 5 mg/mL, 0.5 mg is 0.1 mL, which is 10 units on a U-100 syringe."
+  },
+  {
+   "id": "nv-big",
+   "calc": "Same dose, new vial",
+   "stop": "",
+   "inputs": "old vial 2.5 mg/mL, 20 units, new vial 10 mg/mL",
+   "input": {
+    "nvOld": "2.5",
+    "nvU": "20",
+    "nvNew": "10"
+   },
+   "result": "Check first",
+   "detail": "The new vial is 4 times stronger than the old one. Changes this large are where the worst mix-ups happen. Ask your pharmacist to confirm the new strength, then tick the box above."
+  },
+  {
+   "id": "nv-big-ok",
+   "calc": "Same dose, new vial",
+   "stop": "",
+   "inputs": "old vial 2.5 mg/mL, 20 units, new vial 10 mg/mL, pharmacist confirmed",
+   "input": {
+    "nvOld": "2.5",
+    "nvU": "20",
+    "nvNew": "10",
+    "nvOk": true
+   },
+   "result": "5 units",
+   "detail": "20 units of the 2.5 mg/mL vial holds 0.5 mg. At 10 mg/mL, 0.5 mg is 0.05 mL, which is 5 units on a U-100 syringe."
+  },
+  {
+   "id": "nv-stop-cap",
+   "calc": "Same dose, new vial",
+   "stop": "cap",
+   "inputs": "old vial 2.5 mg/mL, 300 units, new vial 2.5 mg/mL",
+   "input": {
+    "nvOld": "2.5",
+    "nvU": "300",
+    "nvNew": "2.5"
+   },
+   "result": "Do not draw",
+   "detail": "More than 100 units is more than a 1 mL U-100 syringe holds. Check the number you were drawing."
+  },
+  {
+   "id": "nv-stop-tiny",
+   "calc": "Same dose, new vial",
+   "stop": "tiny",
+   "inputs": "old vial 0.5 mg/mL, 10 units, new vial 10 mg/mL",
+   "input": {
+    "nvOld": "0.5",
+    "nvU": "10",
+    "nvNew": "10"
+   },
+   "result": "Do not draw",
+   "detail": "On the new vial that would be under 2 units, too small to measure safely. Ask your pharmacist how to measure it."
+  },
+  {
+   "id": "p2v-sema",
+   "calc": "Pen to vial",
+   "stop": "",
+   "inputs": "compounded vial labeled semaglutide, 2.5 mg/mL typed twice, dose 0.25 mg, U-100 0.5 mL syringe",
+   "input": {
+    "ing": "semaglutide",
+    "c1": "2.5",
+    "c2": "2.5",
+    "mg": "0.25",
+    "sy": "u100-50",
+    "tick": true
+   },
+   "result": "10 units",
+   "detail": "0.25 mg at 2.5 mg per mL is 0.1 mL, which is 10 units on a U-100 syringe."
+  },
+  {
+   "id": "p2v-tirz",
+   "calc": "Pen to vial",
+   "stop": "",
+   "inputs": "compounded vial labeled tirzepatide, 10 mg/mL typed twice, dose 5 mg, U-100 1 mL syringe",
+   "input": {
+    "ing": "tirzepatide",
+    "c1": "10",
+    "c2": "10",
+    "mg": "5",
+    "sy": "u100-100",
+    "tick": true
+   },
+   "result": "50 units",
+   "detail": "5 mg at 10 mg per mL is 0.5 mL, which is 50 units on a U-100 syringe."
+  },
+  {
+   "id": "p2v-stop-salt",
+   "calc": "Pen to vial",
+   "stop": "salt",
+   "inputs": "compounded vial labeled semaglutide sodium or acetate",
+   "input": {
+    "ing": "salt"
+   },
+   "result": "Do not draw",
+   "detail": "FDA says semaglutide sodium and semaglutide acetate are not the same active ingredient as the approved drug and should not be used. Talk to your prescriber before using this vial."
+  },
+  {
+   "id": "p2v-stop-research",
+   "calc": "Pen to vial",
+   "stop": "research",
+   "inputs": "compounded vial labeled \"research use only\"",
+   "input": {
+    "ing": "research"
+   },
+   "result": "Do not draw",
+   "detail": "A vial labeled \"research use only\" or \"not for human consumption\" is not a prescription medicine. Nobody has checked what is in it. Talk to your prescriber."
+  },
+  {
+   "id": "p2v-stop-typo",
+   "calc": "Pen to vial",
+   "stop": "typo",
+   "inputs": "compounded vial labeled semaglutide, 2.5 mg/mL, then 25 mg/mL",
+   "input": {
+    "ing": "semaglutide",
+    "c1": "2.5",
+    "c2": "25"
+   },
+   "result": "Do not draw",
+   "detail": "The two strengths you typed do not match. Read the mg per mL on the vial label again, then type it the same way twice."
+  },
+  {
+   "id": "p2v-stop-sema",
+   "calc": "Pen to vial",
+   "stop": "max-semaglutide",
+   "inputs": "compounded vial labeled semaglutide, 10 mg/mL typed twice, dose 8 mg",
+   "input": {
+    "ing": "semaglutide",
+    "c1": "10",
+    "c2": "10",
+    "mg": "8"
+   },
+   "result": "Do not draw",
+   "detail": "8 mg is more than the highest dose on the Wegovy HD label (7.2 mg). Check that the dose is in mg and that you typed the dose from your vial prescription."
+  },
+  {
+   "id": "p2v-stop-tirz",
+   "calc": "Pen to vial",
+   "stop": "max-tirzepatide",
+   "inputs": "compounded vial labeled tirzepatide, 20 mg/mL typed twice, dose 16 mg",
+   "input": {
+    "ing": "tirzepatide",
+    "c1": "20",
+    "c2": "20",
+    "mg": "16"
+   },
+   "result": "Do not draw",
+   "detail": "16 mg is more than the highest dose on the Zepbound and Mounjaro label (15 mg). Check that the dose is in mg and that you typed the dose from your vial prescription."
+  },
+  {
+   "id": "p2v-stop-ml",
+   "calc": "Pen to vial",
+   "stop": "ml",
+   "inputs": "compounded vial labeled semaglutide, 2.5 mg/mL typed twice, dose 3 mg",
+   "input": {
+    "ing": "semaglutide",
+    "c1": "2.5",
+    "c2": "2.5",
+    "mg": "3"
+   },
+   "result": "Do not draw",
+   "detail": "That works out to 1.2 mL, more than a 1 mL syringe holds. Check the strength is per mL, not for the whole vial, and ask your pharmacist."
+  },
+  {
+   "id": "p2v-stop-tiny",
+   "calc": "Pen to vial",
+   "stop": "tiny",
+   "inputs": "compounded vial labeled tirzepatide, 10 mg/mL typed twice, dose 0.01 mg",
+   "input": {
+    "ing": "tirzepatide",
+    "c1": "10",
+    "c2": "10",
+    "mg": "0.01"
+   },
+   "result": "Do not draw",
+   "detail": "That is under 2 units (0.001 mL), too small to measure safely. Check the dose is in mg, not mcg, and ask your pharmacist."
+  },
+  {
+   "id": "p2v-stop-cap",
+   "calc": "Pen to vial",
+   "stop": "cap",
+   "inputs": "compounded vial labeled semaglutide, 2.5 mg/mL typed twice, dose 1.7 mg, U-100 0.5 mL syringe",
+   "input": {
+    "ing": "semaglutide",
+    "c1": "2.5",
+    "c2": "2.5",
+    "mg": "1.7",
+    "sy": "u100-50"
+   },
+   "result": "Do not draw",
+   "detail": "This dose will not fit the syringe you picked. Use the syringe your pharmacy supplied, or ask your pharmacist. Do not split a dose without asking."
+  },
+  {
+   "id": "zep-single",
+   "calc": "Zepbound vial units",
+   "stop": "",
+   "inputs": "Zepbound or Mounjaro single-dose vial",
+   "input": {
+    "vial": "single"
+   },
+   "result": "Whole vial",
+   "detail": "Nothing to calculate"
+  },
+  {
+   "id": "zep-multi",
+   "calc": "Zepbound vial units",
+   "stop": "",
+   "inputs": "Zepbound or Mounjaro multi-dose vial",
+   "input": {
+    "vial": "multi"
+   },
+   "result": "0.6 mL",
+   "detail": "A fixed amount"
+  },
+  {
+   "id": "protein-lb",
+   "calc": "Protein intake",
+   "stop": "",
+   "inputs": "180 lb, strength training",
+   "input": {
+    "pW": "180",
+    "pU": "lb",
+    "pL": "strength"
+   },
+   "result": "130–180 g a day",
+   "detail": "About 20 g per meal, spread over 3 to 5 meals."
+  },
+  {
+   "id": "protein-kg",
+   "calc": "Protein intake",
+   "stop": "",
+   "inputs": "80 kg, little or no exercise",
+   "input": {
+    "pW": "80",
+    "pU": "kg",
+    "pL": "low"
+   },
+   "result": "65 g a day",
+   "detail": "About 20 g per meal, spread over 3 to 5 meals."
+  },
+  {
+   "id": "creatine-lb",
+   "calc": "Creatine",
+   "stop": "",
+   "inputs": "180 lb",
+   "input": {
+    "cW": "180",
+    "cU": "lb"
+   },
+   "result": "24 g a day",
+   "detail": "For 5 to 7 days, usually split into 4 servings of about 6 g, then 3 to 5 g a day. Loading is optional: 3 g a day reaches the same muscle stores in about 28 days."
+  },
+  {
+   "id": "creatine-kg",
+   "calc": "Creatine",
+   "stop": "",
+   "inputs": "70 kg",
+   "input": {
+    "cW": "70",
+    "cU": "kg"
+   },
+   "result": "21 g a day",
+   "detail": "For 5 to 7 days, usually split into 4 servings of about 5.5 g, then 3 to 5 g a day. Loading is optional: 3 g a day reaches the same muscle stores in about 28 days."
+  }
+ ]
+}

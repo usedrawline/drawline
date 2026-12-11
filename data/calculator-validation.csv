@@ -1,0 +1,78 @@
+id,calculator,inputs,result,detail,hard_stop
+pc-mix-1,Peptide calculator: already mixed,"10 mg vial, 2 mL water, dose 250 mcg, U-100 1 mL syringe",5 units,Volume 0.05 mL. Between lines.,
+pc-mix-2,Peptide calculator: already mixed,"5 mg vial, 2 mL water, dose 250 mcg, U-100 0.3 mL syringe",10 units,Volume 0.1 mL. Clean draw.,
+pc-mix-3,Peptide calculator: already mixed,"10 mg vial, 3 mL water, dose 2 mg, U-100 1 mL syringe",60 units,Volume 0.6 mL. Clean draw.,
+pc-mix-4,Peptide calculator: already mixed,"5 mg vial, 2.5 mL water, dose 333 mcg, U-100 0.5 mL syringe",16.7 units,Volume 0.167 mL. Between lines.,
+pc-mix-u100,Peptide calculator: already mixed,"5 mg vial, 1 mL water, dose 500 mcg, U-100 1 mL syringe",10 units,Volume 0.1 mL. Clean draw.,
+pc-target-1,Peptide calculator: not mixed yet,"10 mg vial, not mixed, dose 250 mcg, land it on 5 units, U-100 1 mL syringe",2 mL,Then draw to 5 units. Between lines.,
+pc-target-2,Peptide calculator: not mixed yet,"5 mg vial, not mixed, dose 250 mcg, land it on 10 units, U-100 0.3 mL syringe",2 mL,Then draw to 10 units. Clean draw.,
+pc-premix-1,Peptide calculator: came as a liquid,"2.5 mg/mL on the label, dose 1 mg, U-100 1 mL syringe",40 units,Volume 0.4 mL. Clean draw.,
+pc-premix-tb,Peptide calculator: came as a liquid,"200 mg/mL on the label, dose 100 mg, 1 mL marked in mL syringe",0.50 mL,Volume 0.5 mL. Clean draw.,
+pc-stop-vial,Peptide calculator: already mixed,"5 mg vial, 0.5 mL water, dose 6 mg, U-100 1 mL syringe",Do not draw,The dose is bigger than the whole vial.,vial
+pc-stop-ml,Peptide calculator: already mixed,"10 mg vial, 2 mL water, dose 10 mg, U-100 1 mL syringe",Do not draw,"That works out to 2 mL, more than a 1 mL syringe holds.",ml
+pc-stop-cap,Peptide calculator: already mixed,"5 mg vial, 2 mL water, dose 1 mg, U-100 0.3 mL syringe",Do not draw,"That is 40 units (0.4 mL), more than this syringe holds (30 units).",cap
+pc-stop-tiny,Peptide calculator: already mixed,"5 mg vial, 2 mL water, dose 1 mcg, U-100 1 mL syringe",Do not draw,Under 2 units is too small to measure safely.,tiny
+pc-stop-mcg,Peptide calculator: came as a liquid,"15 mg/mL on the label, dose 7.5 mcg, U-100 1 mL syringe",Do not draw,Under 2 units is too small to measure safely.,tiny
+pc-stop-premix-ml,Peptide calculator: came as a liquid,"2.5 mg/mL on the label, dose 25 mg, U-100 1 mL syringe",Do not draw,"That works out to 10 mL, more than a 1 mL syringe holds.",ml
+spray-label-1,Peptide calculator: nasal spray,"100 mcg a spray on the label, dose 200 mcg",2 sprays,Each spray 100 mcg. Whole sprays.,
+spray-bottle-1,Peptide calculator: nasal spray,"10 mg in the bottle, 5 mL of liquid, 0.1 mL a spray, dose 600 mcg",3 sprays,Each spray 200 mcg. Whole sprays.,
+spray-between,Peptide calculator: nasal spray,"10 mg in the bottle, 5 mL of liquid, 0.1 mL a spray, dose 500 mcg",2.5 sprays,Each spray 200 mcg. Between sprays.,
+spray-stop-one,Peptide calculator: nasal spray,"100 mcg a spray on the label, dose 50 mcg",Do not use,Your dose is less than one spray (100 mcg a spray).,spray1
+spray-stop-bottle,Peptide calculator: nasal spray,"1 mg in the bottle, 5 mL of liquid, 0.1 mL a spray, dose 2 mg",Do not use,The dose is bigger than the whole bottle.,bottle
+spray-stop-pump,Peptide calculator: nasal spray,"10 mg in the bottle, 5 mL of liquid, 1 mL a spray, dose 500 mcg",Do not use,1 mL is more than one spray holds.,pump
+chart-mix-50,Peptide calculator: marking chart,"5 mg vial, 2 mL water, dose 330 mcg, U-100 0.5 mL syringe",13.2 units is 330 mcg,10 units: 250 mcg; 20 units: 500 mcg; 30 units: 750 mcg; 40 units: 1 mg; 50 units: 1.25 mg,
+drag-mix-20,Peptide calculator: drag the plunger,"10 mg vial, 2 mL water, dose in mcg, U-100 1 mL syringe, plunger moved to the 20-unit mark with the arrow keys",20 units,Dose field 1000 mcg. Clean draw.,
+drag-mix-30,Peptide calculator: drag the plunger,"5 mg vial, 2.5 mL water, dose in mg, U-100 0.3 mL syringe, plunger moved to the 25-unit mark with the arrow keys",25 units,Dose field 0.5 mg. Clean draw.,
+drag-premix-tb,Peptide calculator: drag the plunger,"200 mg/mL on the label, dose in mg, 1 mL marked in mL syringe, plunger moved to the 0.50 mL mark with the arrow keys",0.50 mL,Dose field 100 mg. Clean draw.,
+drag-target-10,Peptide calculator: water from a wanted line,"10 mg vial, not mixed, dose 500 mcg, U-100 1 mL syringe, plunger moved to the 10-unit mark with the arrow keys",2 mL,"Line 10, BAC water 2 mL. Clean draw.",
+pc-stop-cap-premix,Peptide calculator: came as a liquid,"2.5 mg/mL on the label, dose 1 mg, U-100 0.3 mL syringe",Do not draw,"That is 40 units (0.4 mL), more than this syringe holds (30 units).",cap
+plan-1,Plan your supply,"10 mg vial, 2 mL water, dose 250 mcg, U-100 1 mL syringe, 7 a week for 12 weeks",One vial lasts about 28 days (its day-28 discard date). You need 3 vials for 12 weeks.,"Uses your dose from step 1: 250 mcg per injection, 40 doses in each vial, 28 of them used before day 28.",
+plan-2,Plan your supply,"5 mg vial, 2 mL water, dose 500 mcg, U-100 1 mL syringe, 1 a week for 12 weeks",One vial lasts about 28 days (its day-28 discard date). You need 3 vials for 12 weeks.,"Uses your dose from step 1: 500 mcg per injection, 10 doses in each vial, 4 of them used before day 28.",
+ladder-1,Step-up schedule,"10 mg vial, 2 mL water, dose 250 mcg, U-100 1 mL syringe, up 250 mcg a step, 3 steps of 2 weeks","5 units, 10 units, 15 units","step 1, weeks 1–2: 250 mcg; step 2, weeks 3–4: 500 mcg; step 3, weeks 5–6: 750 mcg",
+ladder-stop,Step-up schedule,"10 mg vial, 2 mL water, dose 1.5 mg, U-100 0.5 mL syringe, up 0.5 mg a step, 4 steps of 4 weeks","30 units, 40 units, 50 units, Do not draw","step 1, weeks 1–4: 1.5 mg; step 2, weeks 5–8: 2 mg; step 3, weeks 9–12: 2.5 mg; step 4, weeks 13–16: 3 mg",cap
+cc-bpc,Compound calculator: BPC-157,"5 mg vial, 2 mL water, dose 250 mcg, U-100 1 mL syringe",10 units,Lands on a marked line. Volume: 0.1 mL.,
+cc-sema,Compound calculator: semaglutide,"2.5 mg/mL on the label, dose 0.25 mg, U-100 0.5 mL syringe",10 units,Lands on a marked line. Volume: 0.1 mL.,
+cc-sema-max,Compound calculator: semaglutide,"10 mg/mL on the label, dose 7.2 mg, U-100 1 mL syringe",72 units,Lands on a marked line. Volume: 0.72 mL.,
+cc-tirz,Compound calculator: tirzepatide,"10 mg/mL on the label, dose 5 mg, U-100 1 mL syringe",50 units,Lands on a marked line. Volume: 0.5 mL.,
+cc-trt,Compound calculator: testosterone,"200 mg/mL on the label, dose 100 mg, 1 mL marked in mL syringe",0.50 mL,Draw to the 0.50 mL line.,
+cc-stop-sema,Compound calculator: semaglutide,"10 mg/mL on the label, dose 8 mg, U-100 1 mL syringe",Do not draw,8 mg is more than the highest dose on the Wegovy HD label (7.2 mg).,max-semaglutide
+cc-stop-tirz,Compound calculator: tirzepatide,"20 mg/mL on the label, dose 16 mg, U-100 1 mL syringe",Do not draw,16 mg is more than the highest dose on the Zepbound and Mounjaro label (15 mg).,max-tirzepatide
+cc-stop-vial,Compound calculator: BPC-157,"5 mg vial, 0.5 mL water, dose 6 mg, U-100 1 mL syringe",Do not draw,6 mg is more than the whole vial holds (5 mg).,vial
+cc-stop-ml,Compound calculator: testosterone,"200 mg/mL on the label, dose 250 mg, 1 mL marked in mL syringe",Do not draw,"That works out to 1.25 mL, more than a 1 mL syringe holds.",ml
+cc-stop-cap,Compound calculator: semaglutide,"2.5 mg/mL on the label, dose 1 mg, U-100 0.3 mL syringe",Do not draw,This dose will not fit this syringe.,cap
+cc-stop-tiny,Compound calculator: tirzepatide,"15 mg/mL on the label, dose 7.5 mcg, U-100 1 mL syringe",Do not draw,Under 2 units (0.001 mL) is too small to measure safely.,tiny
+blend-1,Blend calculator,"10 mg vial, 10 mg TB-500, 2 mL water, dose 500 mcg, U-100 1 mL syringe",10 units,Each draw also carries TB-500: 500 mcg (5 mg/mL). Lands on a marked line. Volume: 0.1 mL.,
+m2u-1,mg to units,"5 mg/mL on the label, dose 1 mg, U-100 1 mL syringe",20 units,Lands on a marked line. Volume: 0.2 mL.,
+m2u-2,mg to units,"2 mg/mL on the label, dose 100 mcg, U-100 0.5 mL syringe",5 units,Lands on a marked line. Volume: 0.05 mL.,
+u2m-u100,Units to mg,"5 mg/mL, a reading of 20 units on a U-100 syringe",20 units = 0.2 mL = 1 mg,,
+u2m-u40,Units to mg,"5 mg/mL, a reading of 20 units on a U-40 syringe",20 units = 0.5 mL = 2.5 mg,,
+sema-u2m,Semaglutide units to mg,"2.5 mg/mL on the label, a marking of 20 units on a U-100 1 mL syringe",0.5 mg,20 units on a U-100 1 mL syringe is 0.2 mL. At 2.5 mg per mL that holds 0.5 mg.,
+tirz-u2m,Tirzepatide units to mg,"10 mg/mL on the label, a marking of 25 units on a U-100 0.5 mL syringe",2.5 mg,25 units on a U-100 0.5 mL syringe is 0.25 mL. At 10 mg per mL that holds 2.5 mg.,
+sema-u2m-stop,Semaglutide units to mg,"2.5 mg/mL on the label, a marking of 60 units on a U-100 0.5 mL syringe",Do not draw,A U-100 0.5 mL syringe has no 60 units mark.,cap
+sema-u2m-fwd,"Semaglutide units to mg, switched to mg to units","2.5 mg/mL on the label, dose 0.5 mg, U-100 1 mL syringe, mg to units picked",20 units,Lands on a marked line. Volume: 0.2 mL.,
+bac-1,BAC water,"10 mg vial, dose 250 mcg, land it on 10 units, U-100 syringe",4 mL,"2.5 mg per mL, 40 full doses. Check that 4 mL fits in your vial before adding it.",
+bac-2,BAC water,"10 mg vial, dose 250 mcg, land it on 5 units, U-100 syringe",2 mL,"5 mg per mL, 40 full doses. Each dose fills the syringe to the 5 unit line.",
+bac-u40,BAC water,"10 mg vial, dose 250 mcg, land it on 4 units, U-40 syringe",4 mL,"2.5 mg per mL, 40 full doses. Check that 4 mL fits in your vial before adding it.",
+bac-round,BAC water,"5 mg vial, dose 300 mcg, land it on 10 units, U-100 syringe",1.67 mL,"3 mg per mL, 16 full doses. Most people measure water to 0.1 mL. With 1.7 mL instead, the same dose sits at 10.2 units.",
+bac-stop-vial,BAC water,"5 mg vial, dose 6 mg, land it on 10 units, U-100 syringe",No number shown,The dose is larger than the whole vial. Check the units (mg or mcg).,vial
+nv-1,"Same dose, new vial","old vial 2.5 mg/mL, 20 units, new vial 5 mg/mL",10 units,"20 units of the 2.5 mg/mL vial holds 0.5 mg. At 5 mg/mL, 0.5 mg is 0.1 mL, which is 10 units on a U-100 syringe.",
+nv-big,"Same dose, new vial","old vial 2.5 mg/mL, 20 units, new vial 10 mg/mL",Check first,"The new vial is 4 times stronger than the old one. Changes this large are where the worst mix-ups happen. Ask your pharmacist to confirm the new strength, then tick the box above.",
+nv-big-ok,"Same dose, new vial","old vial 2.5 mg/mL, 20 units, new vial 10 mg/mL, pharmacist confirmed",5 units,"20 units of the 2.5 mg/mL vial holds 0.5 mg. At 10 mg/mL, 0.5 mg is 0.05 mL, which is 5 units on a U-100 syringe.",
+nv-stop-cap,"Same dose, new vial","old vial 2.5 mg/mL, 300 units, new vial 2.5 mg/mL",Do not draw,More than 100 units is more than a 1 mL U-100 syringe holds. Check the number you were drawing.,cap
+nv-stop-tiny,"Same dose, new vial","old vial 0.5 mg/mL, 10 units, new vial 10 mg/mL",Do not draw,"On the new vial that would be under 2 units, too small to measure safely. Ask your pharmacist how to measure it.",tiny
+p2v-sema,Pen to vial,"compounded vial labeled semaglutide, 2.5 mg/mL typed twice, dose 0.25 mg, U-100 0.5 mL syringe",10 units,"0.25 mg at 2.5 mg per mL is 0.1 mL, which is 10 units on a U-100 syringe.",
+p2v-tirz,Pen to vial,"compounded vial labeled tirzepatide, 10 mg/mL typed twice, dose 5 mg, U-100 1 mL syringe",50 units,"5 mg at 10 mg per mL is 0.5 mL, which is 50 units on a U-100 syringe.",
+p2v-stop-salt,Pen to vial,compounded vial labeled semaglutide sodium or acetate,Do not draw,FDA says semaglutide sodium and semaglutide acetate are not the same active ingredient as the approved drug and should not be used. Talk to your prescriber before using this vial.,salt
+p2v-stop-research,Pen to vial,"compounded vial labeled ""research use only""",Do not draw,"A vial labeled ""research use only"" or ""not for human consumption"" is not a prescription medicine. Nobody has checked what is in it. Talk to your prescriber.",research
+p2v-stop-typo,Pen to vial,"compounded vial labeled semaglutide, 2.5 mg/mL, then 25 mg/mL",Do not draw,"The two strengths you typed do not match. Read the mg per mL on the vial label again, then type it the same way twice.",typo
+p2v-stop-sema,Pen to vial,"compounded vial labeled semaglutide, 10 mg/mL typed twice, dose 8 mg",Do not draw,8 mg is more than the highest dose on the Wegovy HD label (7.2 mg). Check that the dose is in mg and that you typed the dose from your vial prescription.,max-semaglutide
+p2v-stop-tirz,Pen to vial,"compounded vial labeled tirzepatide, 20 mg/mL typed twice, dose 16 mg",Do not draw,16 mg is more than the highest dose on the Zepbound and Mounjaro label (15 mg). Check that the dose is in mg and that you typed the dose from your vial prescription.,max-tirzepatide
+p2v-stop-ml,Pen to vial,"compounded vial labeled semaglutide, 2.5 mg/mL typed twice, dose 3 mg",Do not draw,"That works out to 1.2 mL, more than a 1 mL syringe holds. Check the strength is per mL, not for the whole vial, and ask your pharmacist.",ml
+p2v-stop-tiny,Pen to vial,"compounded vial labeled tirzepatide, 10 mg/mL typed twice, dose 0.01 mg",Do not draw,"That is under 2 units (0.001 mL), too small to measure safely. Check the dose is in mg, not mcg, and ask your pharmacist.",tiny
+p2v-stop-cap,Pen to vial,"compounded vial labeled semaglutide, 2.5 mg/mL typed twice, dose 1.7 mg, U-100 0.5 mL syringe",Do not draw,"This dose will not fit the syringe you picked. Use the syringe your pharmacy supplied, or ask your pharmacist. Do not split a dose without asking.",cap
+zep-single,Zepbound vial units,Zepbound or Mounjaro single-dose vial,Whole vial,Nothing to calculate,
+zep-multi,Zepbound vial units,Zepbound or Mounjaro multi-dose vial,0.6 mL,A fixed amount,
+protein-lb,Protein intake,"180 lb, strength training",130–180 g a day,"About 20 g per meal, spread over 3 to 5 meals.",
+protein-kg,Protein intake,"80 kg, little or no exercise",65 g a day,"About 20 g per meal, spread over 3 to 5 meals.",
+creatine-lb,Creatine,180 lb,24 g a day,"For 5 to 7 days, usually split into 4 servings of about 6 g, then 3 to 5 g a day. Loading is optional: 3 g a day reaches the same muscle stores in about 28 days.",
+creatine-kg,Creatine,70 kg,21 g a day,"For 5 to 7 days, usually split into 4 servings of about 5.5 g, then 3 to 5 g a day. Loading is optional: 3 g a day reaches the same muscle stores in about 28 days.",
