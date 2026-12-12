@@ -9,6 +9,8 @@ This repository publishes the data behind two of Drawline's pages, so anyone can
 | [`data/calculator-validation.csv`](data/calculator-validation.csv) ([JSON](data/calculator-validation.json)) | 77 worked cases run through the live calculators, 29 of them hard stops (a draw the calculator refuses) | [Calculator validation](https://usedrawline.com/about/calculator-validation/) |
 | [`data/syringe-accuracy-studies.csv`](data/syringe-accuracy-studies.csv) | 11 studies of how accurately people measure small draws on insulin syringes | [How accurate are insulin syringes at small doses?](https://usedrawline.com/learn/insulin-syringe-accuracy/) |
 
+FDA side effect reports, FDA warning letters and clinical trials, with dated files to download, are on the [data trackers page](https://usedrawline.com/data/).
+
 ## The calculators
 
 - [Peptide calculator](https://usedrawline.com/peptide-calculator/): syringe units from the vial, the water added and the prescribed dose.
@@ -74,7 +76,7 @@ Less accurate than most people think once the draw gets very small. In lab studi
 
 ## Cite
 
-Drawline. *Calculator validation cases* and *Insulin syringe accuracy at small doses*. usedrawline.com, 2026-12-11. https://usedrawline.com/about/calculator-validation/
+Drawline. *Calculator validation cases* and *Insulin syringe accuracy at small doses*. usedrawline.com, 2026-12-12. https://usedrawline.com/about/calculator-validation/
 
 ## License
 
